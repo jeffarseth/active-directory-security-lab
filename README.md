@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# ACTIVE DIRECTORY LAB
+# ACTIVE DIRECTORY SECURITY LAB
 
 </div>
 
