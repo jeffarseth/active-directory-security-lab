@@ -48,7 +48,7 @@ Network: VMware host-only (VMnet1), no external routes
 ## Security scenarios
 
 ### Scenario 1: SMB share over-permission
-[`docs/2026-09-09 log.txt`](docs/2026-09-09%20log.txt), [`docs/2026-09-11 log.txt`](docs/2026-09-11%20log.txt)
+[`docs/2026-09-09 log.md`](docs/2026-09-09%20log.md), [`docs/2026-09-11 log.md`](docs/2026-09-11%20log.md)
 
 The PSL-Support-Private share on WS01 granted read access to
 Domain Users. An associate account (kbennett) with no support
@@ -62,7 +62,7 @@ role connected from KALI01 and read a mock confidential file.
 retains access
 
 ### Scenario 2: AS-REP roasting
-[`docs/2026-09-13 log.txt`](docs/2026-09-13%20log.txt)
+[`docs/2026-09-13 log.md`](docs/2026-09-13%20log.md)
 
 A dedicated test account was created with Kerberos
 preauthentication disabled. Impacket's GetNPUsers captured the encrypted
@@ -75,7 +75,7 @@ AS-REP hash without credentials. Hashcat cracked it offline.
 **Verified:** GetNPUsers can no longer capture a hash
 
 ### Scenario 3: Excessive local administrator access
-[`docs/2026-09-14 log.txt`](docs/2026-09-14%20log.txt)
+[`docs/2026-09-14 log.md`](docs/2026-09-14%20log.md)
 
 An associate (kbennett) was a member of WS01's local
 Administrators group. She connected from KALI01 via NTLM and
