@@ -678,9 +678,9 @@ Get-ADDefaultDomainPasswordPolicy -Identity "ad.pearsonspecterlitt.com" | Select
 ```powershell
 Set-ADDefaultDomainPasswordPolicy -Identity "<domain-fqdn>" -LockoutThreshold <attempts> -LockoutDuration "<hh:mm:ss>" -LockoutObservationWindow "<hh:mm:ss>"
 ```
-**example (2026-08-25):**
+**example (2026-08-27):**
 ```powershell
-Set-ADDefaultDomainPasswordPolicy -Identity "ad.pearsonspecterlitt.com" -LockoutThreshold 5 -LockoutDuration "00:30:00" -LockoutObservationWindow "00:30:00"
+Set-ADDefaultDomainPasswordPolicy -Identity "ad.pearsonspecterlitt.com" -LockoutThreshold 10 -LockoutDuration "00:15:00" -LockoutObservationWindow "00:15:00"
 ```
 **flags:**
 - `-LockoutThreshold` — number of failed attempts before an account locks; `0` disables lockout entirely.
