@@ -6,7 +6,7 @@
 
 </div>
 
-A hands-on Active Directory security lab with misconfigured access controls that will have real consequences for client confidentiality.
+A hands-on Active Directory security lab where misconfigured access controls have real consequences for client confidentiality.
 
 Scenario: a fictional law firm running Windows Server 2025 and Windows 11 workstations on an isolated VMware network.
 
@@ -38,7 +38,7 @@ Network: VMware host-only (VMnet1), no external routes
 - Windows Server 2025 domain controller promoted from scratch.
 - OU structure based on departments: Legal, Administration,
   Finance-Billing, IT.
-- 8 user accounts, security groups, and scoped IT delegation
+- 8 employee accounts (plus a delegated IT-support admin account), security groups, and scoped IT delegation
   (password reset and unlock without full admin rights).
 - Account lockout policy with delegated unlock validation.
 - Targeted audit GPOs on DC01 and WS01 separately.
@@ -81,7 +81,7 @@ An associate (kbennett) was a member of WS01's local
 Administrators group. She connected from KALI01 via NTLM and
 authenticated to C$.
 
-**Evidence:** Events 4624 (logon) and 4733 (removal)
+**Evidence:** Event 4732 (added to local Administrators) and 4672 (elevated token, with SeDebugPrivilege and more) on the exploit; 4733 on removal
 
 **Fix:** Removed kbennett from local Administrators
 
